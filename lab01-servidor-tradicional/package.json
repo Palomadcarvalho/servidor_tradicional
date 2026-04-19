@@ -1,0 +1,13 @@
+{
+  "name": "lab01-servidor-tradicional",
+  "version": "1.0.0",
+  "description": "Sistema de tarefas com arquitetura cliente-servidor tradicional",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["sistemas-distribuidos", "cliente-servidor", "rest-api"],
+  "author": "Aluno PUC Minas",
+  "license": "MIT"
+}

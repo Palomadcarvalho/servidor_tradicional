@@ -1,0 +1,5 @@
+{"timestamp":"2026-04-19T15:49:24.942Z","level":"INFO","message":"HTTP Request","method":"GET","url":"/api/tasks","status":200,"duration":"7ms","userId":"687767f2-7482-4eeb-92c6-5f86790be1a0"}
+{"timestamp":"2026-04-19T15:50:45.476Z","level":"INFO","message":"HTTP Request","method":"GET","url":"/api/tasks?search=tarefa","status":200,"duration":"7ms","userId":"687767f2-7482-4eeb-92c6-5f86790be1a0"}
+{"timestamp":"2026-04-19T15:50:45.479Z","level":"INFO","message":"HTTP Request","method":"GET","url":"/api/tasks?priority=high&orderBy=title&order=ASC","status":200,"duration":"1ms","userId":"687767f2-7482-4eeb-92c6-5f86790be1a0"}
+{"timestamp":"2026-04-19T15:50:45.483Z","level":"INFO","message":"HTTP Request","method":"GET","url":"/api/tasks?dateFrom=2026-01-01&dateTo=2026-12-31","status":200,"duration":"2ms","userId":"687767f2-7482-4eeb-92c6-5f86790be1a0"}
+{"timestamp":"2026-04-19T15:50:45.486Z","level":"INFO","message":"HTTP Request","method":"GET","url":"/api/tasks?priority=high&completed=false&search=tarefa&page=1&limit=5","status":200,"duration":"1ms","userId":"687767f2-7482-4eeb-92c6-5f86790be1a0"}
